@@ -1,0 +1,19 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.register-box {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.register-box input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+}
